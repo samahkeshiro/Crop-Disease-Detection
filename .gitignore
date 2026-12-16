@@ -1,0 +1,21 @@
+# Files the notebook writes into the repo root when it runs
+*.pth
+/model.onnx
+/class_to_idx.json
+/*_manifest*.csv
+/*_history.csv
+/*_config.json
+/confusion_matrices_comparison.png
+
+# Python / Jupyter
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
